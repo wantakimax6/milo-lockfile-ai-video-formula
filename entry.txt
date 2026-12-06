@@ -1,0 +1,11 @@
+MILO LOCKFILE FORMULA — same cat, voice, look.
+LOCK: locks.json pins char, seed 90210, ref, voice, music, LUT.
+CHAR: Milo, small orange tabby, big green eyes, blue knitted scarf, verbatim; ref milo_ref.png, seed 90210.
+TEMPLATE: '[CHAR] [ACTION], [SETTING], Pixar 3D, 9:16, 24fps, [CAM], seed 90210'. NEG: morph, limbs, flicker, text.
+TOOLS: Flux.1 > Pika 2.2 img2vid 5s, motion 4/10, CFG 6 > ElevenLabs > Suno > DaVinci; QC frame0 vs ref.
+SOUND: Milo=milo-soft-02 (stab .55, sim .8), same meow always; rain -21dB, piano 66bpm A minor -16dB, duck -6dB, master -14 LUFS.
+QUALITY: 1080x1920 24fps Pixar 3D warm 3200K slow moves LUT LanternWarm.
+S1: Milo walks alone in rain, lantern unlit, dolly-in.
+S2: lantern lights warm gold, rain turns to sparkles, push-in, piano enters.
+S3: Milo shares light with friends under one big umbrella, crane-up.
+CARRY: last frame N = first frame N+1; only ACTION changes. DRIFT: same seed+ref, motion 3/10. RERUN: regen S1 tomorrow; scarf/eyes/light must match ref.
